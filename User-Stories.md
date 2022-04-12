@@ -1,15 +1,14 @@
 # Users
-- As a new user, I'd like to be able to sign up for an account so that I can start organizing myself and my team.
-- As a current user, I want to be able to update my account information should my name or job title change.   
+- As a new user, I'd like to be able to sign up for an account so that I can start buying and selling crypto.
+- As a current user, I want to be able to update my account information.   
 
 # Portfolio
-- I want to be able to buy or sell cryptos and have it reflected on my portfolio.
-- I want to be able to see my crypto balance and my cash balance
-- I want to be able to see my +- on cryptos I've bought.
-- I want to be able to track profits.
-
+- As a current user, I want to be able to buy or sell cryptos and have it reflected on my portfolio.
+- As a current user, I want to be able to see my crypto balance and my cash balance
+- As a current user, I want to be able to see my +- on cryptos I've bought, so that I can make informed decisions on buying or selling.
+- As a current user, I want to be able to track my profits, so that I can know my overall performance.
 # Watchlists
-- I want to be able to add different cryptos to multiple watchlists to keep a closer eye on them.
+- As a current user, I want to be able to add different cryptos to multiple watchlists to keep a closer eye on them.
 
 # Charts
-- I want to be able to see a graphic chart of the performance of different cryptos.
+- As a current user, I want to be able to see a graphic chart of the performance of different cryptos, so that I can have a better perspective when buying or selling.
